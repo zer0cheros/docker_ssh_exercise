@@ -1,0 +1,7 @@
+services:
+  ssh-lab:
+    build: .
+    container_name: ssh-lab
+    ports:
+      - "2222:22"          # host 2222 → container 22; avoids clashing with host sshd
+    restart: unless-stopped
